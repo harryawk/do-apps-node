@@ -20,7 +20,7 @@
     "mocha": "^6.1.4",
     "moment": "^2.27.0",
     "mongoose": "^5.10.0",
-    "multer": "^1.4.1",
+    "multer": "^2.5.0",
     "aws-sdk": "^2.739.0",
     "supertest": "^4.0.2"
   }
